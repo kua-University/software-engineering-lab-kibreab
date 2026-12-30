@@ -1,0 +1,22 @@
+flowchart TD
+    Librarian([Librarian])
+    Member([Library Member])
+    Admin([Administrator])
+
+    A((Add Books))
+    B((Update Books))
+    C((Search Books))
+    D((Borrow Books))
+    E((Return Books))
+    F((Manage Members))
+    G((Generate Reports))
+
+    Librarian --> A
+    Librarian --> B
+    Librarian --> F
+    Member --> C
+    Member --> D
+    Member --> E
+    Admin --> G
+
+    
